@@ -1,3 +1,9 @@
+const CONFIG = Object.freeze({
+    herramienta: Object.freeze({
+        url: "https://tpz4hm662z-rgb.github.io/calculadora-interes-compuesto-avanzada/"
+    })
+});
+
 let graficoInteres = null;
 
 function calcularInteresCompuesto() {
